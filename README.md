@@ -8,9 +8,6 @@ I'm a finance professional with 3+ years of experience across accounting, financ
 
 My professional journey began in accounting and financial operations, where I developed a practical understanding of financial reporting, reconciliations, month-end closing and financial controls. Over time, my interest has expanded towards understanding the bigger financial picture — how businesses perform, how capital is allocated, how companies are valued and how investment decisions are made.
 
-I'm particularly interested in the intersection of **financial analysis, corporate finance, valuation and investment management**.
-
-This GitHub profile reflects my continued learning, analytical interests and efforts to apply financial concepts to practical business situations.
 
 ---
 
@@ -38,7 +35,15 @@ During my corporate internship at Anytime Invest, I gained exposure to:
 - Advisory documentation and wealth-management processes.
 
 I also completed a social research internship at Lakshyam NGO, where I delivered Excel and office productivity training.
+---
 
+## What I Bring
+
+- **Practical Accounting Experience:** Hands-on understanding of financial reporting, reconciliations, month-end closing and financial controls.
+- **Financial Analysis:** Ability to interpret financial statements, evaluate business performance and understand key financial drivers.
+- **Finance Knowledge:** Understanding of valuation, corporate finance, investment analysis and wealth management.
+- **Analytical & Technical Skills:** Experience using Excel for financial analysis and developing Python skills for financial applications.
+- **Adaptability:** Experience working across different business environments, handling financial data and collaborating with teams.
 ---
 
 ## Areas of Interest
