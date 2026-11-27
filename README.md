@@ -1,131 +1,109 @@
-# Hi, I'm Daman
+# Daman
 
-### Finance Professional | PGDM Finance Candidate | Financial Analysis & Financial Operations
+### Finance Professional | Financial Analysis | Corporate Finance | Investment Analysis
 
-I'm a finance professional with 3+ years of experience in accounting, financial operations, reporting and analysis. Currently pursuing a Post Graduate Diploma in Management (PGDM) in Finance at the Fortune Institute of International Business (FIIB), Delhi.
+**Turning financial information into meaningful business insights.**
 
-My professional background includes financial reporting, general ledger activities, month-end closing, account reconciliations, invoice review, commission analysis and MIS reporting. Alongside my accounting experience, I've gained exposure to wealth management, investor risk profiling, financial planning and investment suitability.
+I'm a finance professional with 3+ years of experience across accounting, financial operations and reporting, currently pursuing a PGDM in Finance at Fortune Institute of International Business (FIIB), Delhi.
 
-I'm interested in applying financial knowledge and analytical skills to business decisions, financial planning and investment analysis. I'm continuously working on strengthening my understanding of corporate finance, financial modelling, valuation and investment management.
+My professional journey began in accounting and financial operations, where I developed a practical understanding of financial reporting, reconciliations, month-end closing and financial controls. Over time, my interest has expanded towards understanding the bigger financial picture — how businesses perform, how capital is allocated, how companies are valued and how investment decisions are made.
 
----
+I'm particularly interested in the intersection of **financial analysis, corporate finance, valuation and investment management**.
 
-## Professional Experience
-
-### Accountant | IOTA Analytics
-*October 2025 – Present | Mohali, Punjab, India*
-
-- Support month-end financial close through cash and bank reconciliations, project-wise invoice cost reviews and financial data validation.
-- Manage sales commission analysis by consolidating sales representative and year-to-date project data.
-- Track invoice realization and revenue-based outstanding commissions.
-- Prepare monthly commission entries, individual commission reports and quarterly bonus statements.
-
-### Account Manager | Maksim Legal Proserve Pvt. Ltd.
-*October 2024 – April 2025 | Delhi, India*
-
-- Managed accounting queries across three client companies by investigating discrepancies and reviewing source records.
-- Prepared month-end accrual, prepaid and reclassification adjustments.
-- Developed MIS reports covering financial trends and variances for internal review.
-
-### Senior Process Associate | Impacct Offshore Consulting Pvt. Ltd.
-*October 2022 – October 2024 | Delhi, India*
-
-- Supported month-end closing activities for approximately 60 entities.
-- Performed bank, credit-card and accounts receivable reconciliations.
-- Reviewed approximately 1,000 invoices, bills and expense reports per cycle.
-- Identified financial-data discrepancies and validated accounting entries to improve reporting accuracy.
+This GitHub profile reflects my continued learning, analytical interests and efforts to apply financial concepts to practical business situations.
 
 ---
 
-## Internship Experience
+## Professional Background
 
-### Corporate Intern | Anytime Invest
-*May 2026 – July 2026 | Delhi, India*
-
-- Applied financial planning, risk-profiling and portfolio-structuring frameworks to assess client risk capacity, risk tolerance and investment suitability.
-- Developed an integrated investor risk-profiling and advisory workflow.
-- Worked on behavioural assessment, financial planning and suitability documentation within a SEBI-registered wealth-management environment.
-
-### Social Research Intern | Lakshyam NGO
-*January 2026 | Delhi, India*
-
-- Delivered Excel and office productivity training during a 15-day social internship.
-- Helped participants develop practical workplace skills through training, feedback and mentoring.
-- Contributed to confidence-building and job readiness.
-
----
-
-## Education
-
-### Post Graduate Diploma in Management (PGDM) – Finance
-**Fortune Institute of International Business (FIIB), Delhi**  
-2025–2027 | CGPA: 8.2
-
-### Bachelor of Commerce (B.Com)
-**Zakir Husain Delhi College, University of Delhi**  
-2019–2022 | CGPA: 7.3
-
----
-
-## Finance & Technical Skills
+My experience combines financial operations with exposure to investment and wealth management.
 
 **Accounting & Financial Operations**
-- General Ledger Accounting
-- Financial Reporting and MIS
-- Month-End Closing
-- Bank and Cash Reconciliation
-- Accounts Receivable Reconciliation
-- Accruals and Prepaid Adjustments
-- Invoice and Expense Review
 
-**Financial Analysis & Corporate Finance**
+Currently working as an Accountant at IOTA Analytics, with previous experience at Maksim Legal Proserve and Impacct Offshore Consulting.
+
+My professional exposure includes:
+- Financial reporting, general ledger activities and month-end closing.
+- Cash, bank and accounts receivable reconciliations.
+- Invoice cost reviews and financial data validation.
+- Sales commission analysis and MIS reporting.
+- Accruals, prepayments and month-end adjustments.
+
+**Wealth Management & Financial Planning**
+
+During my corporate internship at Anytime Invest, I gained exposure to:
+- Investor risk profiling and behavioural assessment.
+- Financial planning and portfolio structuring.
+- Investment suitability and client risk assessment.
+- Advisory documentation and wealth-management processes.
+
+I also completed a social research internship at Lakshyam NGO, where I delivered Excel and office productivity training.
+
+---
+
+## Areas of Interest
+
+I'm focused on developing a deeper understanding of the following areas:
+
+| Area | What interests me |
+|---|---|
+| Corporate Finance | Business performance, capital allocation and financial decision-making |
+| Financial Analysis | Financial statements, ratios, profitability and working capital |
+| Valuation | DCF, WACC, CAPM, beta estimation and relative valuation |
+| Investment Analysis | Risk-return assessment, mutual funds and portfolio analysis |
+| Financial Planning | Investor profiling, suitability and wealth management |
+| Financial Analytics | Applying Excel and Python to financial problems |
+
+---
+
+## Technical Skills
+
+**Finance & Analytical Skills**
 - Financial Statement Analysis
+- Financial Modelling and Forecasting
+- DCF Valuation and Trading Comparables
+- WACC and CAPM
 - Financial Ratio Analysis
 - Working Capital Analysis
-- Financial Forecasting
-- Discounted Cash Flow (DCF) Valuation
-- WACC and CAPM
-- Beta Estimation
-- Trading Comparables
-- Enterprise Value Analysis
-
-**Investment & Wealth Management**
+- Risk and Return Analysis
 - Investor Risk Profiling
-- Financial Planning
-- Investment Suitability
-- Mutual Fund Analysis
-- Portfolio Analysis
 
-**Tools & Technology**
+**Tools**
 - Microsoft Excel
 - Python for Financial Analysis
-- Financial Modelling
-- Data Analysis
+- Financial Data Analysis and Visualisation
 
 ---
 
-## Certifications & Achievements
+## Professional Development
 
-- **CFP Level 1** – Cleared
-- **NISM Series V-A** – Mutual Fund Distributors Certification
-- **Employee of the Month** – Impacct Offshore Consulting Pvt. Ltd.
+**Education**
+
+- PGDM – Finance | Fortune Institute of International Business (FIIB), Delhi | 2025–2027
+- Bachelor of Commerce | Zakir Husain Delhi College, University of Delhi | 2019–2022
+
+**Certifications & Recognition**
+
+- CFP Level 1 – Cleared
+- NISM Series V-A – Mutual Fund Distributors Certification
+- Employee of the Month – Impacct Offshore Consulting Pvt. Ltd.
+
+---
+
+## What I'm Working Towards
+
+I'm continuously strengthening my capabilities in:
+
+- Advanced financial modelling and business valuation.
+- Corporate finance and financial planning & analysis.
+- Credit risk and investment risk assessment.
+- Python-based financial analysis.
+- Investment research and portfolio management.
+
+My long-term objective is to build a career where I can combine my practical accounting background with financial analysis, analytical thinking and investment knowledge to contribute to better business and financial decisions.
 
 ---
 
-## Career Interests
-
-I'm interested in building my career in areas such as:
-
-- Corporate Finance
-- Financial Analysis
-- Financial Planning & Analysis (FP&A)
-- Financial Modelling and Valuation
-- Wealth Management
-- Investment Analysis
-
-I enjoy learning how financial data, analytical methods and business fundamentals come together to support better financial decisions.
-
----
 
 ## Connect With Me
 
